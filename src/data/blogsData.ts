@@ -16,6 +16,99 @@ export interface BlogPost {
 
 export const blogsData: BlogPost[] = [
   {
+    slug: "isitme-cihazi-bakim-servis-takibi",
+    title: "İşitme Cihazı Bakım ve Servis Takibini Düzenli Yönetme",
+    excerpt: "Bakım ve servis taleplerini kişisel notlara bırakmadan kayıt altına alın; cihaz geçmişini, teslim tarihlerini ve sonraki iletişim adımlarını tek akışta takip edin.",
+    content: `İşitme cihazı teslim edildikten sonra başlayan takip süreci, hasta deneyiminin önemli bir parçasıdır. Temizlik, ayar, teknik kontrol veya servis ihtiyacı farklı zamanlarda ortaya çıkabilir. Bu talepler yalnızca telefon görüşmelerinde veya dağınık notlarda kaldığında, ekip geçmiş işlemi bulmakta ve hastaya zamanında dönüş yapmakta zorlanabilir.
+
+## Servis Talebini İlk Görüşmede Netleştirin
+
+Bir servis kaydı açarken sorunun kısa ve anlaşılır biçimde yazılması sonraki adımları kolaylaştırır. Cihazın hangi durumda kullanıldığı, hastanın ne gözlemlediği ve merkezde hangi işlemin planlandığı birlikte kaydedilebilir. Böylece cihaz teslim alındığında ekip aynı bilgiyi yeniden toplamaya çalışmaz.
+
+Kayıtta şu başlıklar başlangıç için yeterlidir:
+
+- Talebin geliş tarihi ve iletişim kanalı
+- Cihaz veya aksesuarla ilgili genel sorun
+- Planlanan kontrol ya da servis adımı
+- Sorumlu ekip üyesi ve tahmini teslim tarihi
+
+## Cihaz Geçmişini Tek Bir Kayıtta Tutun
+
+Bir hastanın cihazla ilgili geçmiş ayarları, önceki servis ziyaretleri ve teslim notları farklı yerlerde tutulduğunda karar vermek zorlaşır. İlgili bilgiler aynı hasta kaydında görülebildiğinde, ekip daha önce yapılan işlemleri dikkate alarak yeni bir öneri sunabilir. Bu yaklaşım hem gereksiz tekrarları azaltır hem de iletişimi daha anlaşılır hale getirir.
+
+## Teslim ve Sonraki Kontrolü Unutmayın
+
+Servis işleminin tamamlanması, sürecin son adımı değildir. Cihaz teslim edildiğinde yapılan işlemin ve hastaya aktarılan kullanım bilgisinin kısa bir notla kaydedilmesi yararlıdır. Uygun görülen durumlarda birkaç gün veya hafta sonra kontrol hatırlatması planlanabilir. Böylece olası bir sorun büyümeden fark edilir.
+
+## Odimax ile Servis Sürecini Görünür Kılın
+
+Odimax [Tamir & Servis](/modules/tamir-servis) ve [Hasta Yönetimi](/modules/hasta-yonetimi) modülleriyle servis taleplerinin ilgili hasta geçmişiyle birlikte izlenmesine yardımcı olur. Sorumlu kişi, işlem durumu ve teslim adımı görünür olduğunda ekip içi bilgi akışı kişilere bağlı kalmaz.
+
+## Sıkça Sorulan Sorular
+
+**Her servis talebi için ayrı kayıt oluşturulmalı mı?**
+
+Talebin durumu, sorumlusu veya teslim tarihi takip edilecekse ayrı bir kayıt açmak geçmişi korumayı kolaylaştırır.
+
+**Servis kaydında teknik ayrıntı ne kadar olmalı?**
+
+Ekibin sonraki adımı anlayacağı kadar açık, ancak gereksiz hasta bilgilerini içermeyecek kadar sınırlı olmalıdır.
+
+**Teslim sonrası kontrol neden önemlidir?**
+
+Hastanın cihazı günlük kullanımda nasıl deneyimlediğini görmek, küçük bir uyum sorununu erken aşamada çözmeye yardımcı olabilir.`,
+    date: "18 Kasım 2026",
+    publishedAt: "2026-11-18",
+    readTime: "4 dk okuma",
+    category: "Servis & Hasta Deneyimi",
+    image: "/blog/hasta-geri-bildirimleri-2026.png",
+  },
+  {
+    slug: "isitme-merkezlerinde-stok-sayimi-uts-uyumu",
+    title: "İşitme Merkezlerinde Stok Sayımı ve ÜTS Uyumunu Birlikte Yönetme",
+    excerpt: "Stok sayımını yalnızca dönemsel bir kontrol olarak görmeyin. Ürün hareketlerini düzenli izleyerek kayıt tutarlılığını ve ekip içi operasyon akışını güçlendirin.",
+    content: `İşitme merkezlerinde stok hareketleri; ürünün tedarik edilmesi, şubeye ulaşması, hastaya ayrılması ve satış sonrasında yapılan işlemlerle birlikte ilerler. Bu adımlardan biri güncel tutulmadığında ekibin elindeki ürün bilgisi ile sistemdeki kayıtlar arasında fark oluşabilir. Düzenli sayım ve kontrollü kayıt, bu farkları erken fark etmeyi sağlar.
+
+## Sayımı Günlük Akışın Bir Parçası Haline Getirin
+
+Kapsamlı sayımların yanında kritik ürün grupları için kısa kontroller planlanabilir. Özellikle hızlı hareket eden ürünler, aksesuarlar ve farklı şubeler arasında transfer edilen cihazlar daha sık gözden geçirilebilir. Sayımın kim tarafından ve hangi tarih aralığında yapıldığı kaydedildiğinde, sonuçlar karşılaştırılabilir hale gelir.
+
+## Ürün Hareketini Kaynağıyla Birlikte İzleyin
+
+Bir ürünün stoktan düşmesi, yalnızca satış anlamına gelmeyebilir. Deneme, servis, şube transferi veya iade gibi hareketler de ayrı değerlendirilebilir. Her hareketin nedeni ve ilgili işlemle bağlantısı görünür olduğunda, dönem sonunda oluşan farkların kaynağını bulmak kolaylaşır.
+
+## ÜTS Kontrolünü Son Adıma Bırakmayın
+
+ÜTS ile ilgili işlemler, ürün kaydı ve hareket bilgileriyle birlikte takip edildiğinde eksik veya gecikmiş adımlar daha erken fark edilebilir. Ürün kabulünde ve hastaya teslim öncesinde kısa kontrol noktaları oluşturmak, ekipte ortak bir çalışma düzeni sağlar. Bu içerik yasal danışmanlık yerine operasyonel takip yaklaşımı sunar; güncel mevzuat ve kurum prosedürleri ayrıca kontrol edilmelidir.
+
+## Şubeler Arası Bilgi Akışını Standartlaştırın
+
+Birden fazla şubede çalışan ekiplerde aynı ürünün farklı adlarla veya farklı not formatlarıyla kaydedilmesi raporlamayı zorlaştırır. Ortak ürün adları, hareket türleri ve sorumluluk adımları belirlemek; yöneticinin stok durumunu daha tutarlı değerlendirmesine yardımcı olur.
+
+## Odimax ile Stok ve ÜTS Takibini Birleştirin
+
+Odimax [Stok Yönetimi](/modules/stok-yonetimi) ve [ÜTS Yönetimi](/modules/uts-yonetimi) modülleri, ürün hareketleri ile ilgili operasyonların aynı sistemde izlenmesine yardımcı olur. Ekip, kayıtları güncel tuttuğunda sayım sonuçlarını ve şube ihtiyaçlarını daha hızlı değerlendirebilir.
+
+## Sıkça Sorulan Sorular
+
+**Stok sayımı ne sıklıkta yapılmalı?**
+
+Merkezin ürün hacmine ve hareket hızına göre günlük kısa kontroller ile haftalık veya aylık kapsamlı sayımlar birlikte planlanabilir.
+
+**ÜTS kaydı stoktan bağımsız mı tutulmalı?**
+
+ÜTS adımları kendi gerekliliklerine göre takip edilir; ancak ürün hareketleriyle ilişkilendirilmesi ekip içi kontrolü kolaylaştırır.
+
+**Şubeler arası transferlerde hangi bilgiler kaydedilmeli?**
+
+Ürün, miktar, çıkış ve varış şubesi, tarih ve sorumlu kişi temel bir kayıt için yeterli başlangıç noktasıdır.`,
+    date: "18 Kasım 2026",
+    publishedAt: "2026-11-18",
+    readTime: "5 dk okuma",
+    category: "Stok & Operasyon",
+    image: "/blog/ekip-surec-standardizasyonu-2026.png",
+  },
+  {
     slug: "isitme-merkezlerinde-hasta-geri-bildirimi-iyilestirme",
     title: "İşitme Merkezlerinde Hasta Geri Bildirimlerini İyileştirmeye Dönüştürme",
     excerpt: "Hasta yorumlarını yalnızca memnuniyet ölçümü olarak değil, randevu, satış sonrası takip ve hizmet kalitesini geliştiren düzenli bir kaynak olarak değerlendirin.",
