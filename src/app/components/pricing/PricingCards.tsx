@@ -61,7 +61,7 @@ export default function PricingCards() {
             <h3 className="text-xl md:text-3xl font-bold text-brand-dark mb-2">
               Aylık Ödeme
             </h3>
-            <p className="text-brand-text mb-3 md:mb-6">Tek Şubeli Merkezler</p>
+            <p className="text-brand-text mb-3 md:mb-6">Tek Şube</p>
             <div className="text-xl md:text-[28px] font-black text-brand-dark mb-8 tracking-tight">
               1.450 TL{" "}
               <span className="text-xl font-bold text-brand-dark/70">
@@ -153,7 +153,7 @@ export default function PricingCards() {
               Özel Fiyat için <br /> İletişime Geçin
             </h3>
             <p className="text-brand-text mb-3 md:mb-6">
-              Birden Fazla Şubesi Olan Merkezler
+              7+ Şubeden Fazla Merkezi Olanlar İçin
             </p>
             <div className="h-[2.5rem] md:mb-[1.8rem]"></div>
 
