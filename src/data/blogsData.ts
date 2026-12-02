@@ -16,6 +16,88 @@ export interface BlogPost {
 
 export const blogsData: BlogPost[] = [
   {
+    slug: "isitme-merkezlerinde-randevu-yogunlugu-yonetimi",
+    title: "İşitme Merkezlerinde Randevu Yoğunluğunu Yönetmenin Pratik Yolları",
+    excerpt: "Yoğun randevu günlerinde ekip planlamasını, hasta iletişimini ve takip adımlarını daha düzenli hale getirecek uygulanabilir yöntemleri keşfedin.",
+    content: `İşitme merkezlerinde yoğunluk yalnızca takvimdeki dolu saatlerden ibaret değildir. Her randevunun süresi, işlem türü, hazırlık ihtiyacı ve sonrasında yapılacak takip adımı birbirinden farklı olabilir. Bu ayrıntılar görünür olmadığında aynı güne fazla iş yüklenebilir ve hastaların bekleme süresi uzayabilir.
+
+## Randevuları İşlem Türüne Göre Planlayın
+
+İşitme testi, cihaz denemesi, teslim, kontrol ve servis görüşmeleri aynı süreye ihtiyaç duymaz. Randevu oluştururken işlem türünü belirtmek, gün içindeki kapasiteyi daha gerçekçi görmenizi sağlar. Böylece kısa bir kontrol için ayrılan saat ile kapsamlı bir görüşme birbirine karışmaz.
+
+## Günlük Takvimi Sabah Yeniden Değerlendirin
+
+Günün başında iptal edilen, ertelenen veya onay bekleyen randevuları kontrol etmek ekip planını güncel tutar. Boşalan saatler bekleme listesindeki hastalar için değerlendirilebilir. Bu yaklaşım, hem kapasite kaybını azaltır hem de daha erken hizmet almak isteyen hastalara seçenek sunar.
+
+## Hatırlatmaları Sürecin Bir Parçası Yapın
+
+Randevu hatırlatması yalnızca unutmayı önlemek için değil, hastanın hazırlıklı gelmesini sağlamak için de kullanılabilir. İşlem için gerekli belgeler veya tahmini süre kısa ve açık biçimde paylaşılabilir. İletişim izinleri ve merkezin veri koruma prosedürleri her zaman dikkate alınmalıdır.
+
+## Odimax ile Takvimi Ekipçe Görünür Kılın
+
+Odimax [Randevu & Takvim](/modules/randevu-takvim) modülüyle randevu saatlerinin, işlem türlerinin ve takip adımlarının ekip tarafından aynı akışta görülmesine yardımcı olur. Günlük plan netleştiğinde ekip, hastaya ayrılan zamanı ve sonraki işi daha kolay yönetebilir.
+
+## Sıkça Sorulan Sorular
+
+**Yoğun günlerde hangi randevular önceliklendirilmeli?**
+
+İşlem süresi, hastanın ihtiyacı ve cihaz teslimi gibi zaman hassasiyeti olan adımlar birlikte değerlendirilmelidir.
+
+**İptal edilen randevu saati nasıl kullanılabilir?**
+
+Uygun hastalara geri dönüş yapılabilir veya ekipteki hazırlık ve takip işleri için ayrılabilir.
+
+**Hatırlatma mesajı ne zaman gönderilmeli?**
+
+Merkezin işleyişine göre randevudan önce uygun bir zaman aralığı belirlenmeli ve hastanın iletişim tercihleri dikkate alınmalıdır.`,
+    date: "2 Aralık 2026",
+    publishedAt: "2026-12-02",
+    readTime: "4 dk okuma",
+    category: "Randevu & Operasyon",
+    image: "/home/05Randevu.webp",
+  },
+  {
+    slug: "isitme-cihazi-satis-sonrasi-uyum-sureci",
+    title: "İşitme Cihazı Satış Sonrası Uyum Sürecini Güçlendirmek",
+    excerpt: "Cihaz tesliminden sonraki ilk haftaları planlı takip, doğru bilgilendirme ve zamanında destek adımlarıyla daha verimli yönetin.",
+    content: `İşitme cihazının teslim edilmesi, hasta yolculuğunun sonu değil yeni bir aşamasıdır. Kullanıcı günlük yaşamında farklı ses ortamlarıyla karşılaştıkça sorular sorabilir, ayar desteğine ihtiyaç duyabilir veya cihazı kullanma konusunda cesaretlendirilmek isteyebilir. Planlı bir satış sonrası süreç, bu ihtiyaçların zamanında fark edilmesine yardımcı olur.
+
+## İlk Gün Bilgilerini Sade Tutun
+
+Teslim sırasında cihazın temel kullanımı, şarj veya pil adımları ve bakım önerileri anlaşılır biçimde aktarılmalıdır. Çok fazla bilgiyi tek seferde vermek yerine, hastanın tekrar bakabileceği kısa notlar ve sonraki kontrol zamanı paylaşılabilir.
+
+## İlk Haftayı Önceden Planlayın
+
+İlk günlerde yapılacak kısa bir iletişim, hastanın cihazla ilgili deneyimini anlamak için değerli bir fırsattır. Kullanım süresi, karşılaşılan ortamlar ve anlaşılmayan noktalar sorulabilir. Böylece ihtiyaç duyulan ayar veya ek açıklama bir sonraki görüşmeye hazırlıklı taşınır.
+
+## Geri Bildirimi Somut Adımlara Dönüştürün
+
+“Alışamadım” gibi genel bir ifadeyi, hangi ortamda ve ne zaman yaşandığını sorarak daha anlaşılır bir kayda dönüştürmek gerekir. Bu notlar sonraki görüşmede hem hastaya hem de ekibe yardımcı olur. Her geri bildirim tıbbi değerlendirme yerine geçmez; gerekli durumlarda ilgili uzman görüşü alınmalıdır.
+
+## Odimax ile Takip Geçmişini Koruyun
+
+Odimax [Hasta Yönetimi](/modules/hasta-yonetimi) ve [Randevu & Takvim](/modules/randevu-takvim) modülleriyle teslim, kontrol ve iletişim adımlarının hasta geçmişiyle birlikte izlenmesine yardımcı olur. Ekip değişse bile önceki görüşmelerin bağlamı korunur ve takip süreci kişisel hatırlatmalara bağlı kalmaz.
+
+## Sıkça Sorulan Sorular
+
+**Satış sonrası ilk görüşme ne zaman yapılmalı?**
+
+Merkezin uygulamasına ve hastanın ihtiyacına göre teslimden sonraki ilk günler içinde uygun bir kontrol planlanabilir.
+
+**Her hastaya aynı takip planı uygulanmalı mı?**
+
+Temel adımlar standart olabilir; ancak kullanım alışkanlığı, cihaz türü ve hastanın geri bildirimine göre takip aralığı uyarlanmalıdır.
+
+**Takip notlarında hangi bilgiler bulunmalı?**
+
+Hastanın aktardığı durum, konuşulan çözüm, sonraki adım ve varsa planlanan tarih kısa ve anlaşılır biçimde yazılmalıdır.`,
+    date: "2 Aralık 2026",
+    publishedAt: "2026-12-02",
+    readTime: "5 dk okuma",
+    category: "Hasta Deneyimi",
+    image: "/home/04Hasta.webp",
+  },
+  {
     slug: "isitme-cihazi-bakim-servis-takibi",
     title: "İşitme Cihazı Bakım ve Servis Takibini Düzenli Yönetme",
     excerpt: "Bakım ve servis taleplerini kişisel notlara bırakmadan kayıt altına alın; cihaz geçmişini, teslim tarihlerini ve sonraki iletişim adımlarını tek akışta takip edin.",
