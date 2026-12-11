@@ -202,7 +202,7 @@ export default function DemoForm() {
               </div>
             </div>
             <span className="text-sm text-brand-text font-medium group-hover:text-brand-dark transition-colors">
-              15 günlük ücretsiz demo sürecini başlatmak istiyorum.
+              7 günlük ücretsiz demo sürecini başlatmak istiyorum.
             </span>
           </label>
 
@@ -232,7 +232,7 @@ export default function DemoForm() {
           disabled={loading}
           className="w-full py-4 rounded-xl bg-gradient-to-r from-brand-blue via-[#02b6da] to-brand-dark bg-[length:200%_auto] animate-text-gradient text-white font-bold hover:scale-[1.01] shadow-md hover:shadow-lg transition-all disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center gap-2 cursor-pointer"
         >
-          {loading ? "Gönderiliyor..." : "15 Günlük Demo Başlat →"}
+          {loading ? "Gönderiliyor..." : "7 Günlük Demo Başlat →"}
         </button>
 
         {/* Güvenlik Notu */}

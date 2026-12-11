@@ -97,7 +97,7 @@ export async function POST(request: Request) {
               
               <div style="margin-top: 30px; padding-top: 20px; border-top: 2px dashed #eeeeee;">
                 <p style="margin: 0; font-size: 13px; color: #666666;">
-                  <strong>✓</strong> 15 günlük ücretsiz demo süreci onayı verildi.<br/>
+                  <strong>✓</strong> 7 günlük ücretsiz demo süreci onayı verildi.<br/>
                   <strong>✓</strong> İletişime geçilmesine izin verildi.
                 </p>
               </div>

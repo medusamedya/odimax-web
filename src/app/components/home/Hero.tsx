@@ -33,7 +33,7 @@ export default function Hero() {
             href="/contact#demo-form"
             className="font-sans flex items-center justify-center gap-2 bg-gradient-to-r from-brand-blue via-[#02b6da] to-brand-dark bg-[length:200%_auto] animate-text-gradient text-white font-medium py-3.5 px-8 rounded-full transition-all duration-300 w-full sm:w-auto shadow-md hover:shadow-lg hover:scale-105"
           >
-            15 Günlük Demo Talep Et
+            7 Günlük Demo Talep Et
             <ArrowRight className="w-5 h-5" />
           </Link>
           {/* Secondary Button */}

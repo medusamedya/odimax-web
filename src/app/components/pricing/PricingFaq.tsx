@@ -16,7 +16,7 @@ const FAQ_DATA = [
   },
   {
     id: 3,
-    question: "15 günlük demo nasıl ilerler?",
+    question: "7 günlük demo nasıl ilerler?",
     answer: "Demo süreci yalnızca sisteme giriş yapıp inceleme süreci değildir. Merkezinizin temel ihtiyaçları değerlendirilir; hasta, randevu, satış, tahsilat ve stok akışlarının Odimax içinde nasıl ilerleyeceği birlikte gösterilir.",
   },
   {

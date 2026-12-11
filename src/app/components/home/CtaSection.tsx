@@ -28,7 +28,7 @@ export default function CtaSection() {
           {/* İçerik Alanı - Boşluklar (margin/padding) daha sıkı ve kompakt hale getirildi */}
           <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12 md:pt-16 pb-4 md:pb-10 flex flex-col items-center text-center">
             <h2 className="mb-6 text-3xl md:text-4xl lg:text-5xl font-semibold tracking-wide leading-tight text-white drop-shadow-sm pb-1">
-              15 Günlük Demo ile Odimax'ı Kendi Merkeziniz Üzerinden
+              7 Günlük Demo ile Odimax'ı Kendi Merkeziniz Üzerinden
               Değerlendirin
             </h2>
 
@@ -41,7 +41,7 @@ export default function CtaSection() {
               href="/contact#demo-form"
               className="flex mb-4 md:mb-8  text-md items-center justify-center gap-2 bg-white hover:bg-gray-50 text-brand-dark font-bold py-2.5 px-4 md:py-3.5 md:px-8 rounded-full transition-all duration-300 w-full sm:w-auto shadow-[0_10px_30px_rgba(111,231,255,0.2)] hover:shadow-[0_15px_40px_rgba(111,231,255,0.4)] hover:scale-105"
             >
-              15 Günlük Demo Talep Et
+              7 Günlük Demo Talep Et
             </Link>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-5 sm:gap-8">
