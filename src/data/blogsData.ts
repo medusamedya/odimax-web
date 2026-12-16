@@ -16,6 +16,96 @@ export interface BlogPost {
 
 export const blogsData: BlogPost[] = [
   {
+    slug: "isitme-merkezlerinde-2027-operasyon-plani",
+    title: "İşitme Merkezleri İçin 2027 Operasyon Planı Hazırlama Rehberi",
+    excerpt: "Yeni yıla girerken randevu, stok, servis ve hasta takip süreçlerinizi ölçülebilir hedeflerle planlayarak merkezinizi daha düzenli yönetin.",
+    content: `Yeni bir yıla hazırlanırken işitme merkezinin yalnızca satış hedeflerini değil, günlük operasyonun tamamını birlikte değerlendirmek gerekir. Randevu yoğunluğu, stok hareketleri, servis talepleri ve satış sonrası takip aynı plan içinde ele alındığında ekip öncelikleri daha net görür.
+
+## Geçen Dönemin Verileriyle Başlayın
+
+Plan hazırlamanın ilk adımı, geçmiş dönemde hangi süreçlerin iyi çalıştığını ve nerelerde tekrar eden aksaklıklar yaşandığını görmektir. Randevuya gelme oranı, denemeden satışa dönüşüm, servis bekleme süresi ve stok hareketleri gibi göstergeler başlangıç için anlamlı bir çerçeve sunar. Amaç yalnızca rakam toplamak değil, her göstergenin günlük işleyişe ne anlattığını değerlendirmektir.
+
+## Hedefleri Ekip Görevlerine Dönüştürün
+
+“Hasta takibini iyileştireceğiz” gibi genel bir hedef, günlük iş planına dönüştürülmediğinde kolayca ertelenebilir. Bunun yerine yeni hasta dönüş süresi, kontrol randevularının takibi veya servis teslim bilgilendirmesi gibi gözlemlenebilir adımlar belirlenebilir. Her adımın sorumlusu ve değerlendirme aralığı açık olduğunda ekip aynı önceliklerle ilerler.
+
+## Şube İhtiyaçlarını Birlikte Değerlendirin
+
+Birden fazla şubesi olan merkezlerde her lokasyonun yoğunluğu ve ürün ihtiyacı farklı olabilir. Ortak rapor başlıkları kullanılırken, şube özelindeki randevu kapasitesi, stok seviyesi ve ekip yapısı da dikkate alınmalıdır. Böylece tek tip hedefler yerine uygulanabilir ve karşılaştırılabilir planlar oluşturulur.
+
+## Planı Düzenli Olarak Güncelleyin
+
+Yıllık plan sabit bir belge olarak kalmamalıdır. Aylık kısa değerlendirmelerle hangi hedeflerin ilerlediği, hangilerinin yeniden ele alınması gerektiği konuşulabilir. Beklenmeyen yoğunluklar, ekip değişiklikleri veya ürün tedarik koşulları planın güncellenmesini gerektirebilir.
+
+## Odimax ile Operasyon Planını Veriye Bağlayın
+
+Odimax [Raporlama & Dashboard](/modules/raporlama-dashboard), [Stok Yönetimi](/modules/stok-yonetimi) ve [Randevu & Takvim](/modules/randevu-takvim) modülleriyle operasyon göstergelerini aynı sistem içinde izlemeye yardımcı olur. Ekip güncel kayıtlarla çalıştığında, planlama toplantıları kişisel tahminler yerine görülebilir verilere dayanır.
+
+## Sıkça Sorulan Sorular
+
+**Operasyon planı ne sıklıkta gözden geçirilmeli?**
+
+Yıllık hedefler belirlenebilir; ancak aylık veya üç aylık kısa değerlendirmelerle planın güncel tutulması daha sağlıklı olur.
+
+**Her şube için aynı hedefler kullanılmalı mı?**
+
+Ortak ölçüm başlıkları kullanılabilir, fakat hedefler şubenin kapasitesi, ekip yapısı ve hasta yoğunluğuna göre uyarlanmalıdır.
+
+**Planlama toplantısında hangi veriler ele alınmalı?**
+
+Randevu, satış sonrası takip, stok, servis ve tahsilat akışlarının merkezin önceliklerine göre birlikte değerlendirilmesi iyi bir başlangıçtır.`,
+    date: "16 Aralık 2026",
+    publishedAt: "2026-12-16",
+    readTime: "5 dk okuma",
+    category: "Yönetim & Operasyon",
+    image: "/blog/yil-sonu-operasyon-plani-2026.png",
+  },
+  {
+    slug: "isitme-merkezlerinde-hasta-verisi-guvenligi",
+    title: "İşitme Merkezlerinde Hasta Verisi Güvenliğini Günlük Süreçlere Taşımak",
+    excerpt: "Hasta bilgilerinin güvenliğini yalnızca teknik bir konu olarak görmeyin; ekip yetkileri, kayıt alışkanlıkları ve düzenli kontrollerle günlük işleyişin parçası haline getirin.",
+    content: `İşitme merkezlerinde hasta kayıtları; iletişim bilgileri, randevu geçmişi, cihaz işlemleri ve görüşme notları gibi farklı içerikleri bir arada barındırır. Bu bilgilerin güvenli tutulması yalnızca kullanılan yazılıma değil, ekibin günlük kayıt ve erişim alışkanlıklarına da bağlıdır. Açık kurallar ve düzenli kontroller, gereksiz veri paylaşımını azaltır.
+
+## Ekip Yetkilerini Göreve Göre Belirleyin
+
+Her çalışan aynı bilgilere erişmek zorunda değildir. Görevin gerektirdiği ekran ve kayıtlarla sınırlı yetkilendirme yapmak, hem kullanım kolaylığı hem de veri güvenliği açısından daha sağlıklı bir yaklaşım sunar. Personel değişikliğinde yetkilerin gözden geçirilmesi de bu sürecin önemli bir parçasıdır.
+
+## Kayıt Notlarını Gerektiği Kadar Tutun
+
+Hasta notları, sonraki işlem için gerekli bilgiyi açıkça aktarmalı; ancak gereksiz hassas ayrıntıları içermemelidir. Kısa, anlaşılır ve işlemle ilgili kayıtlar ekip içi iletişimi güçlendirirken veri yükünü de azaltır. Not formatının ortaklaştırılması, farklı çalışanların aynı standardı kullanmasına yardımcı olur.
+
+## Paylaşım Kanallarını Kontrol Edin
+
+Hasta bilgileri kişisel mesajlaşma uygulamalarında veya ortak kullanılan dosyalarda dağınık biçimde tutulduğunda kontrol zorlaşabilir. Ekip, hangi bilginin hangi kanal üzerinden paylaşılacağını önceden bilmeli; iletişim izinleri ve merkezin veri koruma prosedürleri dikkate alınmalıdır.
+
+## Düzenli Kontrolleri Takvime Ekleyin
+
+Yetki listeleri, eski kullanıcı hesapları, dışa aktarılan dosyalar ve yedekleme süreçleri belirli aralıklarla kontrol edilebilir. Bu kontrollerin sorumlusu ve tarihi kayda alındığında, veri güvenliği yalnızca bir hatırlatma olmaktan çıkar ve ölçülebilir bir iş akışına dönüşür.
+
+## Odimax ile Kayıt Düzenini Destekleyin
+
+Odimax [Hasta Yönetimi](/modules/hasta-yonetimi) ve [Raporlama & Dashboard](/modules/raporlama-dashboard) modülleriyle hasta geçmişinin ve operasyon kayıtlarının merkezi bir yapıda izlenmesine yardımcı olur. Yazılım kullanımı, merkezin kendi KVKK ve erişim politikalarının yerine geçmez; bu politikaların uygulanmasını destekleyen bir araç olarak değerlendirilmelidir.
+
+## Sıkça Sorulan Sorular
+
+**Tüm ekip aynı hasta bilgilerini görmeli mi?**
+
+Erişim, çalışanın görevini yerine getirmesi için gereken bilgilerle sınırlandırılmalıdır.
+
+**Hasta notlarında hangi bilgiler bulunmalı?**
+
+Sonraki işlem için gerekli, doğru ve anlaşılır bilgiler bulunmalı; gereksiz hassas ayrıntılardan kaçınılmalıdır.
+
+**Veri güvenliği kontrolü ne zaman yapılmalı?**
+
+Yeni personel, görev değişikliği veya kullanılan süreçlerde değişiklik olduğunda; ayrıca merkezin belirlediği periyodik aralıklarla kontrol yapılabilir.`,
+    date: "16 Aralık 2026",
+    publishedAt: "2026-12-16",
+    readTime: "5 dk okuma",
+    category: "KVKK & Dijital Güvenlik",
+    image: "/blog/hasta-verisi-guvenligi-2026.png",
+  },
+  {
     slug: "isitme-merkezlerinde-randevu-yogunlugu-yonetimi-2026",
     title: "İşitme Merkezlerinde Randevu Yoğunluğunu Yönetmenin Pratik Yolları",
     excerpt: "Yoğun randevu günlerinde ekip planlamasını, hasta iletişimini ve takip adımlarını daha düzenli hale getirecek uygulanabilir yöntemleri keşfedin.",
