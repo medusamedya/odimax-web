@@ -58,7 +58,7 @@ Yoğunluğa göre aylık değerlendirme yapılması, aksayan adımları erken fa
     publishedAt: "2026-12-30",
     readTime: "4 dk okuma",
     category: "Hasta Deneyimi",
-    image: "/home/05Randevu.webp",
+    image: "/blog/hasta-takip-plani-2026.png",
   },
   {
     slug: "isitme-merkezlerinde-subeler-arasi-performans-izleme",
@@ -103,7 +103,7 @@ Haftalık kısa kontroller ve aylık kapsamlı değerlendirmeler, merkezin büy�
     publishedAt: "2026-12-30",
     readTime: "5 dk okuma",
     category: "Yönetim & Raporlama",
-    image: "/home/hero.webp",
+    image: "/blog/sube-performans-izleme-2026.png",
   },
   {
     slug: "isitme-merkezlerinde-2027-operasyon-plani",
