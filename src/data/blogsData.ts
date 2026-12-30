@@ -16,6 +16,96 @@ export interface BlogPost {
 
 export const blogsData: BlogPost[] = [
   {
+    slug: "yeni-yilda-isitme-merkezi-hasta-takip-plani",
+    title: "Yeni Yılda İşitme Merkezi Hasta Takip Planı Nasıl Kurulur?",
+    excerpt: "Yeni yıl hedeflerinizi hasta iletişimi ve satış sonrası takip adımlarıyla birleştirerek daha düzenli, ölçülebilir bir çalışma planı oluşturun.",
+    content: `Yeni bir yıl, işitme merkezinin hasta ilişkilerini gözden geçirmek ve takip alışkanlıklarını düzenlemek için iyi bir fırsattır. Sadece yeni hasta kazanımına odaklanmak yerine mevcut hastaların kontrol, bakım, servis ve bilgilendirme ihtiyaçlarını da planın içine almak daha dengeli bir çalışma düzeni sağlar.
+
+## Hasta Gruplarını İhtiyaca Göre Ayırın
+
+Yeni başvuranlar, cihaz deneme sürecindeki hastalar, satış sonrası kontrol bekleyenler ve uzun süredir iletişim kurulmamış kişiler aynı takip adımına ihtiyaç duymaz. Hastaları işlem durumuna göre gruplamak, ekip için hangi iletişimin ne zaman yapılacağını daha anlaşılır hale getirir.
+
+## Takip Tarihlerini Kişisel Hatırlatmalara Bırakmayın
+
+Kontrol veya servis görüşmelerinin yalnızca çalışanların kişisel takvimlerinde bulunması, ekip değişikliklerinde bilgi kaybına yol açabilir. Takip tarihi, görüşme konusu ve sonraki adım ilgili hasta kaydıyla birlikte tutulduğunda süreç merkezin ortak hafızasına dönüşür.
+
+## İletişim İçeriğini Amaca Göre Belirleyin
+
+Her arama veya mesaj satış odaklı olmak zorunda değildir. Cihaz kullanımıyla ilgili kısa bir kontrol, randevu hatırlatması veya servis teslim bilgilendirmesi farklı iletişim amaçlarıdır. Mesajın amacı net olduğunda hasta deneyimi daha doğal ve anlaşılır ilerler.
+
+## Aylık Takip Sonuçlarını Değerlendirin
+
+Ay sonunda kaç hastaya ulaşıldığı kadar, hangi takiplerin randevuya veya çözüme dönüştüğü de incelenebilir. Bu değerlendirme ekipteki iş yükünü ve tekrar eden ihtiyaçları görmeye yardımcı olur. Veriler, hastaların kişisel bilgilerini gereksiz yere çoğaltmadan süreç düzeyinde ele alınmalıdır.
+
+## Odimax ile Takip Akışını Düzenleyin
+
+Odimax [Hasta Yönetimi](/modules/hasta-yonetimi) ve [Randevu & Takvim](/modules/randevu-takvim) modülleriyle hasta geçmişini, takip notlarını ve planlanan görüşmeleri aynı akışta görmeye yardımcı olur. Böylece yeni yıl planı kişisel notlardan bağımsız, ekipçe sürdürülebilir bir yapıya taşınabilir.
+
+## Sıkça Sorulan Sorular
+
+**Tüm hastalara aynı sıklıkta ulaşılmalı mı?**
+
+Hayır. Hastanın işlem durumu, cihaz kullanım süreci ve merkezin planına göre uygun takip aralıkları belirlenmelidir.
+
+**Takip kaydında hangi bilgiler bulunmalı?**
+
+İletişim tarihi, görüşmenin amacı, hastanın aktardığı durum ve sonraki adım kısa biçimde yazılabilir.
+
+**Takip planı ne sıklıkta gözden geçirilmeli?**
+
+Yoğunluğa göre aylık değerlendirme yapılması, aksayan adımları erken fark etmeyi kolaylaştırır.`,
+    date: "30 Aralık 2026",
+    publishedAt: "2026-12-30",
+    readTime: "4 dk okuma",
+    category: "Hasta Deneyimi",
+    image: "/home/05Randevu.webp",
+  },
+  {
+    slug: "isitme-merkezlerinde-subeler-arasi-performans-izleme",
+    title: "İşitme Merkezlerinde Şubeler Arası Performansı Sağlıklı İzleme",
+    excerpt: "Birden fazla şubenin sonuçlarını karşılaştırırken yalnızca satışa değil, randevu, stok, servis ve hasta takip göstergelerine birlikte bakın.",
+    content: `Birden fazla şubesi bulunan işitme merkezlerinde performansı doğru değerlendirmek, yalnızca toplam satış rakamlarını karşılaştırmaktan daha fazlasını gerektirir. Her şubenin hasta yoğunluğu, ekip sayısı, lokasyonu ve ürün hareketi farklı olabilir. Bu nedenle ortak ölçüm başlıkları belirlenirken şube koşulları da göz önünde bulundurulmalıdır.
+
+## Aynı Tanımlarla Veri Toplayın
+
+Bir şubede “tamamlanan randevu”, diğerinde yalnızca “oluşturulan randevu” sayılıyorsa karşılaştırma yanıltıcı olur. Randevu, satış, servis, iade ve takip gibi başlıkların ekipler arasında aynı anlamla kullanılması raporların güvenilirliğini artırır.
+
+## Satış Dışındaki Göstergeleri de İnceleyin
+
+Randevuya gelme oranı, deneme sürecinin takibi, servis teslim süresi ve stok hareketlerinin güncelliği merkezin işleyişi hakkında önemli bilgiler verir. Bu göstergeler satış rakamını açıklamaya yardımcı olur ve iyileştirme gereken adımları görünür kılar.
+
+## Şube Koşullarını Karşılaştırmaya Dahil Edin
+
+Daha yoğun bir lokasyondaki şubeyi daha az randevusu olan bir şubeyle yalnızca toplam adet üzerinden kıyaslamak adil olmayabilir. Sonuçları değerlendirirken hasta hacmi, ekip kapasitesi ve ürün çeşitliliği gibi bağlamlar birlikte ele alınmalıdır.
+
+## Sonuçları Ekip Gelişimine Dönüştürün
+
+Raporların amacı şubeleri yalnızca sıralamak değil, iyi çalışan uygulamaları paylaşmak ve destek gereken alanları belirlemektir. Bir şubede başarılı olan randevu teyit süreci diğer ekiplerle paylaşılabilir; stok veya servis akışındaki tekrar eden sorunlar için ortak çözüm geliştirilebilir.
+
+## Odimax ile Ortak Raporlama Düzeni Kurun
+
+Odimax [Raporlama & Dashboard](/modules/raporlama-dashboard), [Stok Yönetimi](/modules/stok-yonetimi) ve [Kasa Yönetimi](/modules/finans-kasa) modülleriyle şube verilerini ortak bir çerçevede değerlendirmeye yardımcı olur. Raporların doğru yorumlanması için merkezinizin kendi hedefleri ve veri politikaları ayrıca dikkate alınmalıdır.
+
+## Sıkça Sorulan Sorular
+
+**Şubeler hangi göstergelerle karşılaştırılmalı?**
+
+Randevu, satış, servis, stok ve hasta takip akışları merkezin önceliklerine göre birlikte değerlendirilebilir.
+
+**En yüksek satış yapan şube her zaman en başarılı şube midir?**
+
+Tek bir gösterge yeterli değildir. Satışın yanında hizmet kalitesi, takip düzeni ve operasyonel sürdürülebilirlik de incelenmelidir.
+
+**Raporlar ne sıklıkta paylaşılmalı?**
+
+Haftalık kısa kontroller ve aylık kapsamlı değerlendirmeler, merkezin büyüklüğüne göre birlikte uygulanabilir.`,
+    date: "30 Aralık 2026",
+    publishedAt: "2026-12-30",
+    readTime: "5 dk okuma",
+    category: "Yönetim & Raporlama",
+    image: "/home/hero.webp",
+  },
+  {
     slug: "isitme-merkezlerinde-2027-operasyon-plani",
     title: "İşitme Merkezleri İçin 2027 Operasyon Planı Hazırlama Rehberi",
     excerpt: "Yeni yıla girerken randevu, stok, servis ve hasta takip süreçlerinizi ölçülebilir hedeflerle planlayarak merkezinizi daha düzenli yönetin.",
